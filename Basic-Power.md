@@ -1,6 +1,6 @@
 ## Overview:
  
-A multifunction script to be used in a control room. Handles the following tasks:
+A multifunction script to be used in a power control room. Handles the following tasks:
 * Monitors battery charge and runs backup generator as needed
 * Outputs battery Alarm through data channels
 * Monitors the weather station
