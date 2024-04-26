@@ -1,1 +1,8 @@
-# Basic Power
+## Overview:
+ 
+A multifunction script to be used in a control room. Handles the following tasks:
+* Monitors battery charge and runs backup generator as needed
+* Outputs battery Alarm through data channels
+* Monitors the weather station
+* Outputs weather data through data channels
+* Outputs weather Alarms through data channels
